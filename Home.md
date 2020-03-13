@@ -36,22 +36,22 @@ In this game, made using the SDL2 library, You will play as a hungry snake looki
 
 •	The objective will be to gain as many fruits as possible before you are thwarted by the enemy snake.
 
-                                               1.2 UI/HUD
-
-                                              START-SCREEN
+                                                 1.2 UI/HUD
+ 
+                                                 START-SCREEN
 •	The game will load with the Snake game title as well as appropriate rights. 
 •	Once the user/player has hit enter then the game will start, loading up the play-screen.
 
-                                              PLAY-SCREEN
+                                                 PLAY-SCREEN
 •	The player will have a score in the top right screen letting he/she know how many fruits they have consumed.
 
-                                              1.3 END GAME
+                                                1.3 END GAME
 •	The game will end if the player touches his tail once.
 •	The game will end if the player crosses paths with the enemy A.I.
 
-                                            1.4 OPTIMIZATION
+                                               1.4 OPTIMIZATION
 
-                                                 PATCH 1.0
+                                                   PATCH 1.0
 •	Our team optimized the controls to better suit the actual arcade classic of Snake, we were able to utilize 
         Boolean's to disable certain movements during certain inputs, it is unfortunately not up to par with the classic 
         but as of now we are satisfied.
@@ -61,7 +61,7 @@ In this game, made using the SDL2 library, You will play as a hungry snake looki
 
 •	Unfortunately as of yet we are unable to create the classic experience using the framework we currently have 
         implemented at this time and further optimization is needed to recreate that experience
-                                                PATCH 1.1
+                                                   PATCH 1.1
 •	Our team will be creating an enemy A.I to follow the players movements we will attempt to make the player drop way 
         points for our A.I to follow.
 •       We added SFX to the player so now whenever you “eat” a fruit you will hear a chomp.
@@ -73,7 +73,7 @@ In this game, made using the SDL2 library, You will play as a hungry snake looki
 •	We hope to polish our movement to the point where it replicates the classic snake feel by the next patch.
 
 
-                                                PATCH  1.2
+                                                  PATCH  1.2
 •	Our team added textures to the games level, player and enemy as well as the fruit(s).
 
 •	We update the intro sound to be the classic metal gear solid alert sound.
