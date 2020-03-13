@@ -1,11 +1,11 @@
 Welcome to the Porting-Snake wiki!
 
 
-                                                   SNAKE
+                                                     SNAKE
 
                                               
-                                              Mike Jenkins – Lead
-                                               Haris Salihagić 
+                                               Mike Jenkins – Lead
+                                                Haris Salihagić 
 
 
                                             1.0	OVERVIEW/STORY
@@ -48,6 +48,7 @@ In this game, made using the SDL2 library, You will play as a hungry snake looki
 •	The game will end if the player crosses paths with the enemy A.I.
 
                                             1.4 Optimization
+
                                                  Patch 1.0
 •	Our team optimized the controls to better suit the actual arcade classic of Snake, we were able to utilize 
         Boolean's to disable certain movements during certain inputs, it is unfortunately not up to par with the classic 
