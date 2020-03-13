@@ -5,7 +5,7 @@ Welcome to the Porting-Snake wiki!
 
                                               
                                            Mike Jenkins – Lead
-                                            Haris Salihagić 
+                                             Haris Salihagić 
  
 
                                            1.0 OVERVIEW/STORY
@@ -48,6 +48,19 @@ In this game, made using the SDL2 library, You will play as a hungry snake looki
                                                 1.3 END GAME
 •	The game will end if the player touches his tail once.
 •	The game will end if the player crosses paths with the enemy A.I.
+                                                    
+                           1.4 ENVIRONMENT ELEMENTS(environments, characters, weapons, etc.) 
+•       There will be 2 Characters in the game and that is the Snake and the Enemy Snake.
+•       The environment is going to be like a backyard a bunch of grass and mud spots with fruits around 
+        The area for the player to collect.
+
+                                  1.5 INTERFACE USAGE(keyboard, controller, etc.) 
+•       The interface will be on keyboard with the usage of the Up,Down,Right and Left Arrows
+
+                       1.6 MENU AND GENERAL GAME USAGE (play / pause / settings / credits / etc ...)
+
+•       The Game doesnt have a pause screen but does have a Controls menu and a Game-Over Screen(if there is enough time a 
+        Credits or pause menu will be added)
 
                                                1.4 OPTIMIZATION
 
@@ -60,7 +73,7 @@ In this game, made using the SDL2 library, You will play as a hungry snake looki
         that the player would make allowing the snake parts to “follow the leader”. 
 
 •	Unfortunately as of yet we are unable to create the classic experience using the framework we currently have 
-        implemented at this time and further optimization is needed to recreate that experience
+        implemented at this time and further optimization is needed to recreate that experience.
                                                    PATCH 1.1
 •	Our team will be creating an enemy A.I to follow the players movements we will attempt to make the player drop way 
         points for our A.I to follow.
@@ -68,7 +81,8 @@ In this game, made using the SDL2 library, You will play as a hungry snake looki
 
 
 
-•	Our team in the future will attempt to implement a more polished version of our menu system, detailing how to play the game as well as what the objective is
+•	Our team in the future will attempt to implement a more polished version of our menu system, detailing how to play 
+        the game as well as what the objective is.
 
 •	We hope to polish our movement to the point where it replicates the classic snake feel by the next patch.
 
@@ -83,5 +97,5 @@ In this game, made using the SDL2 library, You will play as a hungry snake looki
 •	We’ve made a controls menu to show the player what controls to use while playing as well as a little detail on how 
         to play.
 
-•      We updated our A.I snake to be more accurate when following the player to increase the play value of our game 
+•      We updated our A.I snake to be more accurate when following the player to increase the play value of our game.
 
