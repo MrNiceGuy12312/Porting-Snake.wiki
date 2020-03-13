@@ -1,14 +1,14 @@
 Welcome to the Porting-Snake wiki!
 
 
-                                                     SNAKE
+                                                   SNAKE
 
                                               
-                                               Mike Jenkins – Lead
-                                                Haris Salihagić 
+                                            Mike Jenkins – Lead
+                                              Haris Salihagić 
 
 
-                                            1.0	OVERVIEW/STORY
+                                           1.0 OVERVIEW/STORY
 In this game, made using the SDL2 library, You will play as a hungry snake looking to increase its size by eating “fruits”. The more fruits you eat/obtain the larger you get and the higher the score becomes. See how large you can get before outgrow your living space.
 
                                             1.1 CORE GAME PLAY
