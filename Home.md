@@ -49,7 +49,7 @@ In this game, made using the SDL2 library, You will play as a hungry snake looki
 •	The game will end if the player touches his tail once.
 •	The game will end if the player crosses paths with the enemy A.I.
                                                     
-                           1.4 ENVIRONMENT ELEMENTS(environments, characters, weapons, etc.) 
+                        1.4 ENVIRONMENT ELEMENTS(environments, characters, weapons, etc.) 
 •       There will be 2 Characters in the game and that is the Snake and the Enemy Snake.
 •       The environment is going to be like a backyard a bunch of grass and mud spots with fruits around 
         The area for the player to collect.
