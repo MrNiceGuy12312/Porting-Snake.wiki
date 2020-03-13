@@ -12,7 +12,7 @@ Welcome to the Porting-Snake wiki!
 In this game, made using the SDL2 library, You will play as a hungry snake looking to increase its size by eating “fruits”. The more fruits you eat/obtain the larger you get and the higher the score becomes. See how large you can get before outgrow your living space.
 
                                             1.1 CORE GAME PLAY
-Player
+                                        Player
 •	The player will move up and down left and right using the arrow keys.
 •	The player will move the snake over each fruit to gain a higher score. 
 •	The objective is to see how big you and your score can get by eating “fruits”.
