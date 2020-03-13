@@ -57,12 +57,12 @@ In this game, made using the SDL2 library, You will play as a hungry snake looki
                                   1.5 INTERFACE USAGE(keyboard, controller, etc.) 
 •       The interface will be on keyboard with the usage of the Up,Down,Right and Left Arrows
 
-                       1.6 MENU AND GENERAL GAME USAGE (play / pause / settings / credits / etc ...)
+                   1.6 MENU AND GENERAL GAME USAGE (play / pause / settings / credits / etc ...)
 
 •       The Game doesnt have a pause screen but does have a Controls menu and a Game-Over Screen(if there is enough time a 
         Credits or pause menu will be added)
 
-                                               1.4 OPTIMIZATION
+                                               1.7 OPTIMIZATION
 
                                                    PATCH 1.0
 •	Our team optimized the controls to better suit the actual arcade classic of Snake, we were able to utilize 
