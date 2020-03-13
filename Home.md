@@ -55,12 +55,12 @@ In this game, made using the SDL2 library, You will play as a hungry snake looki
         The area for the player to collect.
 
                                   1.5 INTERFACE USAGE(keyboard, controller, etc.) 
-•       The interface will be on keyboard with the usage of the Up,Down,Right and Left Arrows
+•       The interface will be on keyboard with the usage of the Up,Down,Right and Left Arrows.
 
                    1.6 MENU AND GENERAL GAME USAGE (play / pause / settings / credits / etc ...)
 
 •       The Game doesnt have a pause screen but does have a Controls menu and a Game-Over Screen(if there is enough time a 
-        Credits or pause menu will be added)
+        Credits or pause menu will be added).
 
                                                1.7 OPTIMIZATION
 
