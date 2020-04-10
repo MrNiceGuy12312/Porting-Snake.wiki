@@ -3,9 +3,9 @@ Welcome to the Porting-Snake wiki!
 
                                                  SNAKE
 
-                                              
-                                           Mike Jenkins – Lead
-                                             Haris Salihagić 
+                                              Haris Salihagić – Lead 
+                                              Mike Jenkins 
+                                            
  
 
                                            1.0 OVERVIEW/STORY
